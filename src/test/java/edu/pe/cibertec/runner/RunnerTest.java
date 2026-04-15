@@ -11,5 +11,6 @@ import org.junit.runner.RunWith;
         plugin = {"pretty"},
         tags = "not @ignore"
 )
+
 public class RunnerTest {
 }
